@@ -1,0 +1,4 @@
+﻿  clsMyStack.cpp
+C:\Users\gena\source\repos\clsMyQueue\clsMyQueue\clsDblLinkedList.h(176,13): error C3861: 'DeleteFirstNode': identifier not found
+C:\Users\gena\source\repos\clsMyQueue\clsMyQueue\clsDblLinkedList.h(176,28): message : 'DeleteFirstNode': function declaration must be available as none of the arguments depend on a template parameter
+C:\Users\gena\source\repos\clsMyQueue\clsMyQueue\clsDblLinkedList.h(255): message : see reference to class template instantiation 'clsDblLinkedList<T>' being compiled
